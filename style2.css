@@ -1,0 +1,139 @@
+* {
+  margin: 0;
+  font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+}
+
+#menu2 {
+  background-color: rgb(34,37,37);
+  width: 100%;
+  height: 70px;
+  display: flex;
+  align-content: center;
+  justify-content: flex-end;
+}
+
+.menuprincipal2 {
+  display: flex;
+  width: 100px;
+  height: 35px;
+  border-style: solid;
+  border-radius: 10px;
+  border-color: rgb(78, 85, 85);
+  border-color: rgb(78, 85, 85);
+  background-color: rgb(78, 85, 85);
+  list-style-type: none;
+  text-align: center;
+  justify-content: center;
+  align-items: center;
+ margin: 3%;
+}
+/*--generaal-*/
+.contenido1{
+  background-color:rgb(78, 85, 85);
+  width: 100%;
+  height: 250px;
+  display: flex;
+  position: relative;
+}
+.izquierda1{
+  background-color: rgb(34,37,37);
+  width: 45%;
+  height: 200px;
+  margin: 3%;
+   border: 2px solid rgb(78, 85, 85);
+  
+}
+.general{
+  color: #ffffff;
+  text-transform: uppercase;
+  text-align-last: center;
+  margin-top: 2%;
+}
+.INFOg{
+  color: #ffffff;
+  text-align: left;
+  letter-spacing: 2px;
+  margin:3%;
+}
+.imagen1{
+   background-color: rgb(78, 85, 85);
+  width: 45%;
+  height: 200px;
+  border: 2px solid rgb(78, 85, 85);
+  justify-content: center;
+  align-items: center;
+  margin-top: 3%;
+}
+.img1{
+  width: 65%;
+    height: 200px;
+    margin-left: 4%
+}
+/*--especifico-*/
+.contenido2{
+  background-color:rgb(78, 85, 85);
+  width: 100%;
+  height: 290px;
+  display: flex;
+  position: relative;
+}
+.izquierda2{
+  background-color: rgb(34,37,37);
+  width: 30%;
+  height: 220px;
+  margin: 2%;
+   border: 2px solid rgb(34,37,37);
+  
+}
+.especifico1{
+  color: #fff5f5;
+  text-transform: uppercase;
+  text-align-last: center;
+  margin-top: 1%;
+}
+.INFOe1{
+  color: #ffffff;
+  text-align: left;
+  letter-spacing: 2px;
+  margin:3%;
+}
+.izquierda3{
+  background-color: rgb(34,37,37);
+  width: 30%;
+  height: 220px;
+  margin: 2%;
+   border: 2px solid rgb(34,37,37);
+  
+}
+.especifico2{
+  color: #ffffff;
+  text-transform: uppercase;
+  text-align-last: center;
+  margin-top: 1%;
+}
+.INFOe2{
+  color: #ffffff;
+  text-align: left;
+  letter-spacing: 2px;
+  margin:3%;
+}
+.izquierda4{
+  background-color: rgb(34,37,37);
+  width: 30%;
+  height: 220px;
+  margin: 2%;
+   border: 2px solid rgb(34,37,37);
+  
+}
+.especifico3{
+  color: #ffffff;
+  text-transform: uppercase;
+  text-align-last: center;
+  margin-top: 1%;
+}
+.INFOe3{
+  color: #ffffff;
+  text-align: left;
+  letter-spacing: 2px;
+  margin:3%;
+}
